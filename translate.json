@@ -1,0 +1,33 @@
+{
+    "en": {
+        "translation": {
+            "not-found": "Sorry, the page you are looking for could not be found.",
+            "not-found-p": "Page Not Found",
+            "uzbek": "Uzbek",
+            "russian": "Russian",
+            "english": "English",
+            "home": "Home",
+            "business": "Business",
+            "entertainment": "Entertainment",
+            "health": "Health"
+        }
+    },
+    "ru": {
+        "translation": {
+            "not-found": "Извините, вы не смогли найти страницу, которую ищете.",
+            "not-found-p": "Страница не найдена",
+            "uzbek": "Узбекский",
+            "russian": "Русский",
+            "english": "Английский"
+        }
+    },
+    "uz": {
+        "translation": {
+            "not-found": "Siz qidirayotgan sahifa topilmadi.",
+            "not-found-p": "Sahifa topilmadi",
+            "uzbek": "O'zbekcha",
+            "russian": "Ruscha",
+            "english": "Inglizcha"
+        }
+    }
+}
