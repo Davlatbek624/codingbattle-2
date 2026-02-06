@@ -22,7 +22,12 @@ export default function App() {
         <span class="text-2xl  text-blue-600 ">Loading...</span>
       </div>
       </>}>
-
+{/* git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Davlatbek624/codingbattle-2.git
+git push -u origin main */}
         <Routes>
           <Route path='/' element={<>
             <PageTitle title='Home' />

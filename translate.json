@@ -1,33 +1,65 @@
 {
     "en": {
         "translation": {
-            "not-found": "Sorry, the page you are looking for could not be found.",
-            "not-found-p": "Page Not Found",
             "uzbek": "Uzbek",
             "russian": "Russian",
             "english": "English",
             "home": "Home",
             "business": "Business",
             "entertainment": "Entertainment",
-            "health": "Health"
+            "health": "Health",
+            "science": "Science",
+            "sports": "Sports",
+            "technology": "Technology",
+            "close": "Close",
+            "general": "General",
+            "menu": "Menu",
+            "oops": "Oops! The page you are  looking for might have been removed, had its name changed, or is temporarily unavailable. Please check the URL or return to the homepage.",
+            "not-found": "Page Not Found",
+            "back-to": "Back to Home Page",
+            "welcome-to": "Welcome to Home Page"
         }
     },
     "ru": {
         "translation": {
-            "not-found": "Извините, вы не смогли найти страницу, которую ищете.",
-            "not-found-p": "Страница не найдена",
             "uzbek": "Узбекский",
             "russian": "Русский",
-            "english": "Английский"
+            "english": "Английский",
+            "home": "Главная",
+            "business": "Бизнес",
+            "entertainment": "Развлечения",
+            "health": "Здоровье",
+            "science": "Наука",
+            "sports": "Спорт",
+            "technology": "Технология",
+            "close": "Закрыть",
+            "general": "Общее",
+            "menu": "Меню",
+            "oops": "Упс! Страница, которую вы ищете, могла быть удалена, изменить свое название или временно недоступна. Пожалуйста, проверьте URL-адрес или вернитесь на главную страницу.",
+            "not-found": "Страница не найдена",
+            "back-to": "Назад на главную страницу",
+            "welcome-to": "Добро пожаловать на домашнюю страницу"
         }
     },
     "uz": {
         "translation": {
-            "not-found": "Siz qidirayotgan sahifa topilmadi.",
-            "not-found-p": "Sahifa topilmadi",
             "uzbek": "O'zbekcha",
             "russian": "Ruscha",
-            "english": "Inglizcha"
+            "english": "Inglizcha",
+            "home": "Bosh sahifa",
+            "business": "Biznes",
+            "entertainment": "Ko'ngilochar",
+            "health": "Sog'liq",
+            "science": "Fan",
+            "sports": "Sport",
+            "technology": "Texnologiya",
+            "close": "Yopish",
+            "general": "Umumiy",
+            "menu": "Menyu",
+            "oops": "Ups! Siz qidirayotgan sahifa olib tashlangan, nomini o‘zgartirgan yoki vaqtincha mavjud emas bo‘lishi mumkin. URL manzilni tekshiring yoki bosh sahifaga qayting.",
+            "not-found": "Sahifa topilmadi",
+            "back-to": "Bosh sahifaga qaytish",
+            "welcome-to": "Uy sahifasiga xush kelibsiz"
         }
     }
 }
